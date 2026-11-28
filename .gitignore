@@ -1,0 +1,5 @@
+# clasp links each folder to its own Apps Script project; create your own with `clasp create`
+.clasp.json
+.clasprc.json
+node_modules/
+.DS_Store
