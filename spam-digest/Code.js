@@ -14,7 +14,7 @@ function sanitizeUntrusted(text, maxLen) {
     .normalize('NFKC')
     .replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2064\ufeff]/g, ' ')
     .replace(/\b(?:[a-z][a-z0-9+.-]*):\/\/\S*/gi, '[url removed]')
-    .replace(/\bwww\.\S+/gi, '[url removed]')
+    .replace(/(?<![@\w.-])www\.\S+/gi, '[url removed]')
     .replace(/\b(?:FROM|SUBJECT|DATE|PREVIEW|LINK|DIGEST[\s_-]*TOKEN)\s*:/gi, '[label removed]')
     .replace(/</g, '‹')
     .replace(/>/g, '›')
