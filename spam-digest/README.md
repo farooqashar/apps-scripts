@@ -33,7 +33,7 @@ clasp push
 clasp open   # then run setup() once from the editor
 ```
 
-`setup()` creates a weekly time trigger (Sunday, 6 pm hour), creates a secret digest token in Script Properties, logs it, and sends the first digest straight away. Copy the token from the execution log (or run `showDigestToken()`) into the Claude task prompt in place of `<PASTE_DIGEST_TOKEN_HERE>`. Don't commit it.
+`setup()` creates a weekly time trigger (Sunday, 6 pm hour), creates a secret `DIGEST_TOKEN` in Script Properties, and sends the first digest straight away. Copy `DIGEST_TOKEN` from **Project Settings → Script Properties** in the Apps Script editor into the Claude task prompt in place of `<PASTE_DIGEST_TOKEN_HERE>`. Don't commit it.
 
 ## Config
 

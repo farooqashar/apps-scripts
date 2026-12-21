@@ -75,11 +75,6 @@ function sendSpamDigest() {
   );
 }
 
-// Logs the digest token so you can paste it into the Claude task prompt.
-function showDigestToken() {
-  Logger.log(`Digest token: ${getDigestToken_()}`);
-}
-
 // Run this ONCE. It schedules the weekly run and sends a first digest right away.
 function setup() {
   ScriptApp.getProjectTriggers()
@@ -92,6 +87,5 @@ function setup() {
     .atHour(18)
     .create();
 
-  showDigestToken();
   sendSpamDigest();
 }
