@@ -1,6 +1,6 @@
 # Spam Digest
 
-Every Sunday at 6 pm, this script emails me a plain-text list of everything in my Gmail spam folder from the past 8 days: sender, subject, date, a 200-character preview and a direct link to each email.
+Every Sunday at 6 pm, this script emails me a plain-text list of everything in my Gmail spam folder from the past 8 days: sender, subject, date, a 200-character preview and a direct link to each email. Sender, subject and preview have URLs and field labels removed and are wrapped in `<<< >>>`, and the digest carries a secret token so the agent can reject forged copies.
 
 ## Why it exists
 
@@ -33,7 +33,7 @@ clasp push
 clasp open   # then run setup() once from the editor
 ```
 
-`setup()` creates a weekly time trigger (Sunday, 6 pm hour) and sends the first digest straight away.
+`setup()` creates a weekly time trigger (Sunday, 6 pm hour), creates a secret `DIGEST_TOKEN` in Script Properties, and sends the first digest straight away. Copy `DIGEST_TOKEN` from **Project Settings → Script Properties** in the Apps Script editor into the Claude task prompt in place of `<PASTE_DIGEST_TOKEN_HERE>`. Don't commit it.
 
 ## Config
 
